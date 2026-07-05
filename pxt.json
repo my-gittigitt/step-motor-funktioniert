@@ -1,0 +1,25 @@
+{
+    "name": "step motor funktioniert",
+    "description": "",
+    "dependencies": {
+        "core": "*",
+        "v1": "*",
+        "pxt-28byj-48-stepper": "github:sarahhyy/pxt-28BYJ-48-stepper#v0.0.5"
+    },
+    "files": [
+        "main.blocks",
+        "main.ts",
+        "README.md"
+    ],
+    "testFiles": [
+        "test.ts"
+    ],
+    "targetVersions": {
+        "target": "8.1.13",
+        "targetId": "calliopemini"
+    },
+    "supportedTargets": [
+        "calliopemini"
+    ],
+    "preferredEditor": "blocksprj"
+}
